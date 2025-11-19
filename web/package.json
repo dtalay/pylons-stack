@@ -1,0 +1,38 @@
+{
+  "name": "@org/web",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "next": "~15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "nx": {
+    "targets": {
+      "build": {
+        "executor": "@nx/next:build",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "{projectRoot}/.next"
+        }
+      },
+      "prune-lockfile": {
+        "cache": true,
+        "executor": "@nx/js:prune-lockfile",
+        "outputs": [
+          "{workspaceRoot}/web/dist/package.json",
+          "{workspaceRoot}/web/dist/pnpm-lock.yaml"
+        ]
+      },
+      "docker:build": {
+        "dependsOn": [
+          "build",
+          "prepare-dist",
+          "prune-lockfile"
+        ]
+      }
+    }
+  }
+}
