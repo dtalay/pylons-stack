@@ -1,0 +1,12 @@
+{
+  "targets": {
+    "docker:compose": {
+      "dependsOn": ["@org/api:docker:build", "@org/web:docker:build"],
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "docker compose up",
+        "cwd": "{workspaceRoot}"
+      }
+    }
+  }
+}
