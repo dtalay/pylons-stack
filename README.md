@@ -1,28 +1,53 @@
-# PylonStack
+# Pylons Stack - a Monorepo setup that scales from one team to several teams
 
-Pylon Stack is a batteries-included starter kit for building modern full-stack applications with real production infrastructure from day one. It brings together Nx, Next.js, Fastify, Drizzle ORM, Zod, Tailwind, and shadcn/ui, all arranged in a clean monorepo that’s ready to grow with your product.
+<p align="center">
+  <img src="./docs/images/pylon.png" width="80" />
+</p>
 
-Instead of stitching tools together or bolting on infrastructure later, Pylon Stack gives you an application layer and an infrastructure layer that are already designed to work in sync. The stack ships with Terraform, AWS, and Kubernetes templates out of the box, so spinning up a full environment—from database to load balancer—is something you can do early, not at the end.
+Pylons Stack is a batteries-included starter kit for modern full-stack apps, pairing a clean Nx monorepo with Next.js, Fastify, Drizzle ORM, Zod, Tailwind, and shadcn/ui. It comes with Terraform, AWS, and Kubernetes templates so you can stand up real production-grade infrastructure from day one. The idea is simple: smooth developer experience on top, reliable cloud architecture underneath. Build your product, not your setup.
 
-The goal is simple: a stack that feels as smooth as modern DX should, but with the power and control of running on real cloud architecture. Pylon is the support structure between elegant app development and reliable, scalable infrastructure, letting you focus on building your product instead of building your setup.
+## Stacks
 
-## Roadmap
+### Frontend
 
-- [ ] NextJS
-- [ ] Fastify
+- [x] NextJS
 - [ ] Tailwind
 - [ ] Shadcn UI
-- [ ] Drizzle ORM
-- [ ] Zod / Drizzle-Zod
-- [ ] Dockerfile
-- [ ] Docker-compose
-- [ ] Github Actions
-- [ ] Kubernetes
-- [ ] Terraform
-- [ ] Redis
 - [ ] Storybook
 - [ ] NextJS MultiZone
 - [ ] React Vite
 - [ ] Tan-Start Stack
-- [ ] JWT Authentication
-- [ ] TRPC?
+- [ ] JWT Authentication (Client-side)
+
+### Backend
+
+- [x] Fastify
+- [ ] NestJS
+- [ ] Go
+- [ ] Drizzle ORM
+- [ ] Zod / Drizzle-Zod
+- [ ] JWT Authentication (Server-side)
+- [ ] TRPC (Server-side)
+
+### Infra
+
+- [x] Dockerfile
+- [x] Docker-compose
+- [ ] Github Actions
+- [ ] Kubernetes
+- [ ] Terraform
+- [ ] Redis
+- [ ] Postgres
+
+### Telemetry
+
+- [ ] Open Telemetry
+- [ ] Prometheus
+- [ ] Grafana
+- [ ] Sentry
+
+### Analytics
+
+- [ ] Matomo
+- [ ] Growthbook (Feature-flag and Gradual rollout)
+- [ ] Unleash (Feature-flag and Gradual rollout)
